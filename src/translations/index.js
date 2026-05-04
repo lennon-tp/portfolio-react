@@ -10,13 +10,6 @@ const translations = {
     home: {
       greeting: "Salut, je suis",
       name: "Lennon",
-      iAm: "Je suis ",
-      roles: [
-        "Etudiant en informatique",
-        "Developpeur Web",
-        "Passionne de cybersecurite",
-        "Administrateur systeme",
-      ],
       description:
         "Titulaire d'une licence en informatique, je possede des competences en developpement web (HTML, CSS, JavaScript), en bases de donnees et en programmation avec Python, C et Java. J'ai egalement des connaissances en Docker, en cybersecurite et en administration Linux. Serieux, motive et passionne par les technologies, je souhaite poursuivre mes etudes dans le cloud et la cybersecurite tout en participant a des projets techniques pour renforcer mes competences.",
       downloadCV: "Telecharger CV",
@@ -70,13 +63,6 @@ const translations = {
     home: {
       greeting: "Hello, it's",
       name: "Lennon",
-      iAm: "I hold a ",
-      roles: [
-        "Computer Science Student",
-        "Web Developer",
-        "Cybersecurity Enthusiast",
-        "System Administrator",
-      ],
       description:
         "Bachelor's degree in Computer Science and have skills in web development (HTML, CSS, JavaScript), databases, and programming with Python, C, and Java. I also have knowledge of Docker, cybersecurity, and Linux administration. Motivated and passionate about technology, I aim to continue my studies in cloud computing and cybersecurity while working on technical projects to improve my professional skills.",
       downloadCV: "Download Resume",

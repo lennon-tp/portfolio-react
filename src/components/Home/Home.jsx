@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { BsLinkedin, BsGithub, BsInstagram, BsTwitterX } from "react-icons/bs";
 import { useLanguage } from "../../context/LanguageContext";
 import { useTheme } from "../../context/ThemeContext";
-import useTypewriter from "../../hooks/useTypewriter";
 import Threads from "../UI/Threads/Threads";
 import styles from "./Home.module.css";
 
@@ -32,7 +31,6 @@ const SOCIAL_LINKS = [
 function Home() {
   const { t } = useLanguage();
   const { theme } = useTheme();
-  const displayedRole = useTypewriter(t.home.roles);
 
   // useMemo : la reference du tableau ne change que si theme change
   // sans ca, chaque frappe du typewriter recreait un nouveau tableau
@@ -64,11 +62,6 @@ function Home() {
         <h1 className={styles.title}>
           <span className={styles.titleAccent}>{t.home.name}</span>
         </h1>
-
-        <div className={styles.roleWrapper}>
-          <span className={styles.rolePrefix}>{t.home.iAm}</span>
-          <span className={styles.roleText}>{displayedRole}</span>
-        </div>
 
         <p className={styles.description}>{t.home.description}</p>
 
