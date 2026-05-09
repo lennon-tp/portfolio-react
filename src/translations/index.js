@@ -10,8 +10,7 @@ const translations = {
     home: {
       greeting: "Salut, je suis",
       name: "Lennon",
-      description:
-        "Titulaire d'une licence en informatique, je possede des competences en developpement web (HTML, CSS, JavaScript), en bases de donnees et en programmation avec Python, C et Java. J'ai egalement des connaissances en Docker, en cybersecurite et en administration Linux. Serieux, motive et passionne par les technologies, je souhaite poursuivre mes etudes dans le cloud et la cybersecurite tout en participant a des projets techniques pour renforcer mes competences.",
+      description: "Administrateur d'applications a l'Oceanienne de Services Business et titulaire d'une licence en informatique, je dispose de competences en developpement et en technologies web, notamment en PHP et Node.js. J'ai egalement des competences en programmation (Python, C, Java), en gestion de bases de donnees, en protocoles reseaux, ainsi qu'en conteneurisation avec Docker. Mes competences s'etendent aussi aux bases en cybersecurite et en administration Linux.",
       downloadCV: "Telecharger CV",
       contact: "Contact",
     },
@@ -63,8 +62,7 @@ const translations = {
     home: {
       greeting: "Hello, it's",
       name: "Lennon",
-      description:
-        "Bachelor's degree in Computer Science and have skills in web development (HTML, CSS, JavaScript), databases, and programming with Python, C, and Java. I also have knowledge of Docker, cybersecurity, and Linux administration. Motivated and passionate about technology, I aim to continue my studies in cloud computing and cybersecurity while working on technical projects to improve my professional skills.",
+      description: "Application Administrator at Oceanienne de Services Business and holder of a Bachelor's degree in Computer Science, I have skills in web development and technologies, particularly in PHP and Node.js. I also have experience in programming (Python, C, Java), database management, network protocols, and containerization with Docker. My skill set further extends to foundational knowledge in cybersecurity and Linux administration.",
       downloadCV: "Download Resume",
       contact: "Contact",
     },

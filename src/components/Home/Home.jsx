@@ -28,13 +28,15 @@ const SOCIAL_LINKS = [
   },
 ];
 
+const CV_LINKS = {
+  fr: "/cv/TCHEN_PAN_Lennon-CV-0526.pdf",
+  en: "/cv/TCHEN_PAN_Lennon_Resume_0526.pdf",
+};
+
 function Home() {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const { theme } = useTheme();
 
-  // useMemo : la reference du tableau ne change que si theme change
-  // sans ca, chaque frappe du typewriter recreait un nouveau tableau
-  // et declenchait un re-mount du canvas WebGL -> clignotement
   const threadsColor = useMemo(
     () =>
       theme === "dark"
@@ -82,7 +84,7 @@ function Home() {
 
         <div className={styles.btnGroup}>
           <a
-            href="/cv/TCHEN-PAN-Lennon-CV-Decembre-2025.pdf"
+            href={CV_LINKS[lang]}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary"
