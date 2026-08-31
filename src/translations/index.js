@@ -10,7 +10,7 @@ const translations = {
     home: {
       greeting: "Salut, je suis",
       name: "Lennon",
-      description: "Administrateur d'applications a l'Oceanienne de Services Business et titulaire d'une licence en informatique, je dispose de competences en developpement et en technologies web, notamment en PHP et Node.js. J'ai egalement des competences en programmation (Python, C, Java), en gestion de bases de donnees, en protocoles reseaux, ainsi qu'en conteneurisation avec Docker. Mes competences s'etendent aussi aux bases en cybersecurite et en administration Linux.",
+      description: "Étudiant en Master Informatique à l'Université de Bordeaux, je dispose de compétences en développement et en technologies web, notamment en PHP et Node.js. J'ai également des compétences en programmation (Python, C, Java), en gestion de bases de données, en protocoles réseaux, ainsi qu'en conteneurisation avec Docker. Mes compétences s'étendent aussi aux bases en cybersécurité et en administration Linux.",
       downloadCV: "Telecharger CV",
       contact: "Contact",
     },
@@ -62,9 +62,8 @@ const translations = {
     home: {
       greeting: "Hello, it's",
       name: "Lennon",
-      description: "Application Administrator at Oceanienne de Services Business and holder of a Bachelor's degree in Computer Science, I have skills in web development and technologies, particularly in PHP and Node.js. I also have experience in programming (Python, C, Java), database management, network protocols, and containerization with Docker. My skill set further extends to foundational knowledge in cybersecurity and Linux administration.",
+      description: "Master's student in Computer Science at the University of Bordeaux, I have skills in web development and technologies, particularly in PHP and Node.js. I also have experience in programming (Python, C, Java), database management, network protocols, and containerization with Docker. My skill set further extends to foundational knowledge in cybersecurity and Linux administration.",      contact: "Contact",
       downloadCV: "Download Resume",
-      contact: "Contact",
     },
     education: {
       title: "Education & Experience",

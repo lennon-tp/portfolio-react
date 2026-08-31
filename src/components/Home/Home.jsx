@@ -28,13 +28,10 @@ const SOCIAL_LINKS = [
   },
 ];
 
-const CV_LINKS = {
-  fr: "/cv/TCHEN_PAN_Lennon-CV-0526.pdf",
-  en: "/cv/TCHEN_PAN_Lennon_Resume_0526.pdf",
-};
+const CV_PATH = "/cv/TCHEN-PAN-Lennon-CV-0926.pdf";
 
 function Home() {
-  const { t, lang } = useLanguage();
+  const { t } = useLanguage();
   const { theme } = useTheme();
 
   const threadsColor = useMemo(
@@ -84,13 +81,14 @@ function Home() {
 
         <div className={styles.btnGroup}>
           <a
-            href={CV_LINKS[lang]}
+            href={CV_PATH}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary"
           >
             {t.home.downloadCV}
           </a>
+
           <a
             href="#contact"
             className="btn btn-outline"
