@@ -128,6 +128,18 @@ const projects = [
     status: "completed",
     github: "https://github.com/lennon-tp/miss-tahiti",
   },
+    {
+    id: 12,
+    titleFr: "Projet-Mazing 2026",
+    titleEn: "Projet-Mazing 2026",
+    category: "academique",
+    technologies: ["Java 21", "Gradle", "JUnit"],
+    descFr: "Jeu de labyrinthe en vue isométrique développé en Java dans le cadre d'un projet de programmation orientée objet.",
+    descEn: "Isometric maze game developed in Java as part of an object-oriented programming project.",
+    image: "/images/projet_mazing_project.png",
+    status: "completed",
+    github: "https://github.com/lennon-tp/projet-mazing",
+  },
 ];
 
 export default projects;
